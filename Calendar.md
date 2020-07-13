@@ -79,7 +79,6 @@ For each week, complete an entry that includes at least the following main point
 
 * [Introducing PHP](https://www.linkedin.com/learning/learning-php-2/welcome?u=2223545)
 * [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics/welcome?u=2223545)<br>
-
 **Practical:**  [PHP](#prac-7---php)<br> & <br>[Group Project Work](#pracs-7-10---group-project-work) 
 
 
@@ -88,8 +87,7 @@ For each week, complete an entry that includes at least the following main point
 **Learning Resources:** 
 
 * [WordPress: Building Themes from Scratch Using Underscores](https://www.lynda.com/WordPress-tutorials/WordPress-Building-Themes-from-Scratch-Using-Underscores/491704-2.html)
-* [DRY Development](https://www.lynda.com/WordPress-tutorials/WordPress-Developer-Tips-DRY-Development/174281-2.html)
-
+* [DRY Development](https://www.lynda.com/WordPress-tutorials/WordPress-Developer-Tips-DRY-Development/174281-2.html)<br>
 **Practical:** [Group Project Work](#pracs-7-10---group-project-work)
 
 ## Week 9 - CSS pre-processing with Sass
