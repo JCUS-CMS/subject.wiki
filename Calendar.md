@@ -36,17 +36,17 @@ For each week, complete an entry that includes at least the following main point
 
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** [Introduction to Web Design and Development](https://www.linkedin.com/learning/introduction-to-web-design-and-development/welcome?u=2223545)<br>
-**Practical:** [Basic Web Design](#prac-1---basic-web-design)
 
 ## Week 2 - Overview of CMSs
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** [WordPress Essential Training](https://www.linkedin.com/learning/wordpress-5-essential-training/wordpress-an-introduction?u=2223545)<br>
-**Practical:**  [Joomla CMS](#prac-2---joomla-cms)
+**Practical:** [Basic Web Design](#prac-1---basic-web-design)
+
 
 ## Week 3 - WordPress: installation, settings, content, navigation, using themes and plugins
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** [WordPress Workflows](https://www.linkedin.com/learning/wordpress-workflows-2015/welcome?u=2223545)<br>
-**Practical:** [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
+**Practical:**  [Joomla CMS](#prac-2---joomla-cms)
 
 ## Week 4 - Development and deployment workflows
 **Relevance to Assessment:** _Assignments, Practicals, Presentation_<br>
@@ -55,8 +55,8 @@ For each week, complete an entry that includes at least the following main point
 * [Mapping the Modern Web Design Process](https://www.linkedin.com/learning/mapping-the-modern-web-design-process/welcome?u=2223545)
 * [Version Control for Everyone](https://www.linkedin.com/learning/version-control-for-everyone-2/version-control-it-s-not-just-for-programmers?u=2223545)
 * [Migrating WordPress with WP Migrate DB and DB pro](https://www.linkedin.com/learning/migrating-wordpress-with-wp-migrate-db-and-db-pro/welcome?u=2223545)
+**Practical:** [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
 
-**Practical:** [Local Development & Deployment](#prac-4---local-development--deployment) 		
 
 ## Week 5 - WordPress: Developing Child Themes
 **Relevance to Assessment:** _Assignments, Practicals_<br>
@@ -64,12 +64,13 @@ For each week, complete an entry that includes at least the following main point
 
 * [WordPress: Building Child Themes](https://www.linkedin.com/learning/wordpress-building-child-themes-3/level-up-to-wordpress-developer?u=2223545)
 * [Design Responsive WordPress Themes in the Browser](https://www.linkedin.com/learning/learning-responsive-web-design-in-the-browser/design-responsive-wordpress-themes-in-the-browser?u=2223545)
+**Practical:** [Local Development & Deployment](#prac-4---local-development--deployment) 		
 
-**Practical:** [WordPress Child Themes](#prac-5---wordpress-child-themes) 
 
 ## Week 6 - Project/client introduction, group project management
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** [Having daily stand-up meetings](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2?u=2223545)<br>
+**Practical:** [WordPress Child Themes](#prac-5---wordpress-child-themes) 
 **Practical:**  [Group Setup](#prac-6---group-setup) 
 
 ## Week 7 - PHP Programming
@@ -80,6 +81,7 @@ For each week, complete an entry that includes at least the following main point
 * [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics/welcome?u=2223545)
 
 **Practical:**  [PHP](#prac-7---php)<br> & <br>[Group Project Work](#pracs-7-10---group-project-work) 
+
 
 ## Week 8 - WordPress: Developing Custom Themes
 **Relevance to Assessment:** _Assignments, Practicals_<br>
