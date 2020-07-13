@@ -54,7 +54,7 @@ For each week, complete an entry that includes at least the following main point
 
 * [Mapping the Modern Web Design Process](https://www.linkedin.com/learning/mapping-the-modern-web-design-process/welcome?u=2223545)
 * [Version Control for Everyone](https://www.linkedin.com/learning/version-control-for-everyone-2/version-control-it-s-not-just-for-programmers?u=2223545)
-* [Migrating WordPress with WP Migrate DB and DB pro](https://www.linkedin.com/learning/migrating-wordpress-with-wp-migrate-db-and-db-pro/welcome?u=2223545)
+* [Migrating WordPress with WP Migrate DB and DB pro](https://www.linkedin.com/learning/migrating-wordpress-with-wp-migrate-db-and-db-pro/welcome?u=2223545)<br>
 **Practical:** [WordPress CMS & Group Interviews](#prac-3---wordpress-cms--group-interviews)
 
 
@@ -63,22 +63,22 @@ For each week, complete an entry that includes at least the following main point
 **Learning Resources:** 
 
 * [WordPress: Building Child Themes](https://www.linkedin.com/learning/wordpress-building-child-themes-3/level-up-to-wordpress-developer?u=2223545)
-* [Design Responsive WordPress Themes in the Browser](https://www.linkedin.com/learning/learning-responsive-web-design-in-the-browser/design-responsive-wordpress-themes-in-the-browser?u=2223545)
+* [Design Responsive WordPress Themes in the Browser](https://www.linkedin.com/learning/learning-responsive-web-design-in-the-browser/design-responsive-wordpress-themes-in-the-browser?u=2223545)<br>
 **Practical:** [Local Development & Deployment](#prac-4---local-development--deployment) 		
 
 
 ## Week 6 - Project/client introduction, group project management
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** [Having daily stand-up meetings](https://www.linkedin.com/learning/agile-at-work-driving-productive-agile-meetings/having-daily-stand-up-meetings-2?u=2223545)<br>
-**Practical:** [WordPress Child Themes](#prac-5---wordpress-child-themes) 
-**Practical:**  [Group Setup](#prac-6---group-setup) 
+**Practical:** [WordPress Child Themes](#prac-5---wordpress-child-themes) <br>
+[Group Setup](#prac-6---group-setup) 
 
 ## Week 7 - PHP Programming
 **Relevance to Assessment:** _Assignments, Practicals_<br>
 **Learning Resources:** 
 
 * [Introducing PHP](https://www.linkedin.com/learning/learning-php-2/welcome?u=2223545)
-* [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics/welcome?u=2223545)
+* [PHP with MySQL Essential Training](https://www.linkedin.com/learning/php-with-mysql-essential-training-1-the-basics/welcome?u=2223545)<br>
 
 **Practical:**  [PHP](#prac-7---php)<br> & <br>[Group Project Work](#pracs-7-10---group-project-work) 
 
